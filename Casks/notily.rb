@@ -2,11 +2,11 @@ cask "notily" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "1.0.1"
-  sha256 arm:          "8c8c6d6c0b1346068e50b290f2659fd9d6197a3d4e005b4bb7144bb0e82fad1a",
-         intel:        "2ad068f4f05abe303279b452d59667d4f88a0c644f9518ff537632604643d93e",
-         arm64_linux:  "5ac8388d8740226bf3e00625cdc5b941b7f308fae93e783d1400995375272bc6",
-         x86_64_linux: "a396dbb8147253a9405e22d67afd6910cdb0a305c0cc76ded92db46d2cfb950a"
+  version "1.0.2"
+  sha256 arm:          "1562565049d5be3f5dd73de461fe39da7efca3859e395c072556fa77089b7bd9",
+         intel:        "d9e4c82ffd8cac9ecd76de48afe999e0a4aed43033b39070adaf45b3dba217a4",
+         arm64_linux:  "1905a2807384406ea27228e0244ebe07f4125b61437f9137d6f9fc95afba06cb",
+         x86_64_linux: "c59807105e905d08185a1ed3eca8fa9c8471a714519520761abe40f38e9922a9"
 
   url "https://github.com/snowfallapps/notily-cli/releases/download/v#{version}/notily_#{version}_#{os}_#{arch}.zip"
   name "Notily CLI"
